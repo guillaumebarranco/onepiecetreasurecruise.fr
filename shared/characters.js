@@ -3800,6 +3800,13 @@ const allRareRecruitCharactersList = [
               hasKeyLb: true,
               hasSupport: true,
             },
+            {
+              id: "4691",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4691.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: true,
+            },
           ],
         ],
       },
@@ -4757,6 +4764,13 @@ const allRareRecruitCharactersList = [
             {
               id: "4679",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4679.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: true,
+            },
+            {
+              id: "4694",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4694.png",
               hasLb: true,
               hasKeyLb: true,
               hasSupport: true,
@@ -6906,6 +6920,10 @@ const allRareRecruitCharactersList = [
               id: "4677",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4677.png",
             },
+            {
+              id: "4692",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4692.png",
+            },
           ],
         ],
       },
@@ -7466,6 +7484,10 @@ const allRareRecruitCharactersList = [
             {
               id: "4678",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4678.png",
+            },
+            {
+              id: "4693",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4693.png",
             },
           ],
         ],
