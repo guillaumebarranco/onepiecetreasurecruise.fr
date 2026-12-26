@@ -2514,6 +2514,13 @@ const allRareRecruitCharactersList = [
               hasKeyLb: true,
               hasSupport: false,
             },
+            {
+              id: "4703",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/700/4703.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: false,
+            },
           ],
         ],
       },
@@ -2994,6 +3001,27 @@ const allRareRecruitCharactersList = [
             {
               id: "4663",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4663.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: true,
+            },
+            {
+              id: "4698",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4698.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: true,
+            },
+            {
+              id: "4701",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/700/4701.png",
+              hasLb: true,
+              hasKeyLb: true,
+              hasSupport: true,
+            },
+            {
+              id: "4702",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/700/4702.png",
               hasLb: true,
               hasKeyLb: true,
               hasSupport: true,
@@ -7229,11 +7257,11 @@ const allRareRecruitCharactersList = [
             },
             {
               id: "4696",
-              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/jap/4/400/4696.png",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4696.png",
             },
             {
               id: "4697",
-              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/500/4697.png",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4697.png",
             },
           ],
         ],
@@ -7495,14 +7523,6 @@ const allRareRecruitCharactersList = [
             {
               id: "4534",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/500/4534.png",
-            },
-            {
-              id: "4678",
-              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4678.png",
-            },
-            {
-              id: "4693",
-              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4693.png",
             },
           ],
         ],
@@ -9990,6 +10010,12 @@ const allRareRecruitCharactersList = [
                 "https://onepiecetreasurecruise.fr/img/characters/rr/f3069.png",
             },
           ],
+          [
+            {
+              id: "4693",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4693.png",
+            },
+          ],
         ],
       },
       {
@@ -10332,6 +10358,12 @@ const allRareRecruitCharactersList = [
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/jap/4/400/4479.png",
             },
           ],
+          [
+            {
+              id: "4678",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/600/4678.png",
+            },
+          ],
         ],
       },
       {
@@ -10638,6 +10670,16 @@ const allRareRecruitCharactersList = [
             {
               id: "4684",
               imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/jap/4/600/4684.png",
+            },
+          ]
+          [
+            {
+              id: "4704",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/700/4704.png",
+            },
+            {
+              id: "4705",
+              imgUrl: "https://2shankz.github.io/optc-db.github.io/api/images/thumbnail/glo/4/700/4705.png",
             },
           ]
         ]
